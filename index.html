@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USAMA OB — SALON COIFFURE</title>
+  <style>
+    :root {
+      --bg: #121110;
+      --card: #1b1917;
+      --ink: #f5f2eb;
+      --muted: #b5ada0;
+      --gold: #d4af61;
+      --border: #2f2a24;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--ink); line-height: 1.65; }
+    header {
+      background: radial-gradient(circle at top, #29231a 0%, var(--bg) 70%);
+      border-bottom: 1px solid var(--border);
+      padding: 44px 16px;
+      text-align: center;
+    }
+    .sub {
+      letter-spacing: 3px;
+      color: var(--gold);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    header h1 { font-size: 2.2rem; color: var(--gold); letter-spacing: 1px; }
+    header p { color: var(--muted); margin-top: 8px; }
+    .offer-badge {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.95rem;
+      background: rgba(212, 175, 97, 0.12);
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      background: var(--gold);
+      color: #14120f;
+      text-decoration: none;
+      padding: 12px 26px;
+      border-radius: 10px;
+      font-weight: 700;
+    }
+    .container { max-width: 880px; margin: 32px auto; padding: 0 16px; display: grid; gap: 20px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .brand-img {
+      width: 100%;
+      max-height: 460px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    h2 { font-size: 1.2rem; color: var(--gold); margin-bottom: 14px; }
+    h3 { font-size: 1rem; color: var(--ink); margin: 18px 0 10px; }
+    ul { list-style: none; display: grid; gap: 12px; }
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 10px;
+      gap: 12px;
+    }
+    li:last-child { border-bottom: none; padding-bottom: 0; }
+    .price { color: var(--gold); font-weight: 700; white-space: nowrap; }
+    .info p { color: var(--muted); margin-bottom: 8px; }
+    .info a { color: var(--ink); }
+    footer { text-align: center; color: var(--muted); font-size: 0.9rem; padding: 28px 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="sub">SALON COIFFURE</div>
+    <h1>USAMA OB</h1>
+    <p>حلاقة وتصفيف وعناية احترافية — حجز سريع ومباشر عبر واتساب.</p>
+    <div class="offer-badge">Taifa حلاقة الرجال 20 درهم فقط</div><br />
+    <a class="btn" href="https://wa.me/212690975119?text=Bonjour%20USAMA%20OB%2C%20je%20souhaite%20r%C3%A9server%20un%20rendez-vous" target="_blank" rel="noopener">
+      احجز موعدك عبر واتساب (+212 690975119)
+    </a>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <img class="brand-img" src="983212212_2771714123258077_133780.webp" alt="USAMA OB Salon Coiffure" />
+    </section>
+
+    <section class="card">
+      <h2>لائحة الأثمنة</h2>
+
+      <h3>الخدمات الأساسية</h3>
+      <ul>
+        <li><span>Taifa حلاقة الرجال</span><span class="price">20 درهم فقط</span></li>
+        <li><span>حلاقة الأطفال</span><span class="price">15 درهم</span></li>
+        <li><span>حلاقة الشعر (رجال)</span><span class="price">25 درهم</span></li>
+        <li><span>حلاقة الشعر + اللحية</span><span class="price">30 درهم</span></li>
+        <li><span>تحديد اللحية (طراساج) فقط</span><span class="price">10 دراهم</span></li>
+      </ul>
+
+      <h3>خدمات إضافية اختيارية</h3>
+      <ul>
+        <li><span>غسل الشعر + تصفيف (بروشينغ)</span><span class="price">15 درهم</span></li>
+        <li><span>تنظيف الوجه (كوماج + ماسك)</span><span class="price">25 درهم</span></li>
+        <li><span>حلاقة شاملة (شعر + لحية + غسل الشعر)</span><span class="price">40 درهم</span></li>
+        <li><span>باقة العريس (حلاقة شاملة + عناية متكاملة بالبشرة)</span><span class="price">150 درهم</span></li>
+      </ul>
+    </section>
+
+    <section class="card info">
+      <h2>أوقات العمل والتواصل</h2>
+      <p>واتساب الحجز المباشر: <a href="https://wa.me/212690975119" target="_blank" rel="noopener">+212 690975119</a></p>
+      <p>الاثنين – السبت: 09:30 – 21:00</p>
+      <p>العنوان: أضف العنوان هنا — <a href="https://maps.google.com" target="_blank" rel="noopener">فتح في خرائط جوجل</a></p>
+    </section>
+  </main>
+
+  <footer>© 2026 USAMA OB — SALON COIFFURE</footer>
+</body>
+</html>

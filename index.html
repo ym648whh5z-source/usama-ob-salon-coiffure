@@ -6,12 +6,15 @@
   <title>USAMA OB — SALON COIFFURE</title>
   <style>
     :root {
-      --bg: #121110;
-      --card: #1b1917;
-      --ink: #f5f2eb;
-      --muted: #b5ada0;
-      --gold: #d4af61;
-      --border: #2f2a24;
+      --bg: #26292d;
+      --wall: #3f4246;
+      --card: #1d1f22;
+      --ink: #f4f5f7;
+      --muted: #c2c6cc;
+      --gold: #e0a92b;
+      --gold-soft: rgba(224, 169, 43, 0.16);
+      --led: #eef2f6;
+      --border: #52565c;
     }
 
     * {
@@ -20,65 +23,82 @@
       padding: 0;
     }
 
+    html,
     body {
-      background: var(--bg);
+      width: 100%;
+      overflow-x: hidden;
+      background: linear-gradient(180deg, var(--wall) 0%, var(--bg) 55%, #17191c 100%);
       color: var(--ink);
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
       line-height: 1.6;
     }
 
     .wrap {
+      display: block;
+      width: 100%;
       max-width: 720px;
       margin: 0 auto;
-      padding: 24px 16px 40px;
+      padding: 20px 14px 40px;
+    }
+
+    header,
+    .card,
+    footer {
+      display: block;
+      width: 100%;
     }
 
     header {
-      background: radial-gradient(circle at top, rgba(212, 175, 97, 0.16), transparent 65%);
-      border-bottom: 1px solid var(--border);
-      padding: 36px 16px 28px;
+      background: radial-gradient(circle at top, var(--gold-soft), rgba(29, 31, 34, 0.92) 70%);
+      border: 1px solid var(--border);
+      box-shadow: 0 0 0 1px rgba(238, 242, 246, 0.08), 0 14px 32px rgba(0, 0, 0, 0.35);
+      padding: 32px 16px 26px;
       text-align: center;
       border-radius: 16px;
     }
 
     .sub {
       letter-spacing: 3px;
-      color: var(--gold);
-      font-size: 0.85rem;
+      color: var(--led);
+      font-size: 0.82rem;
       text-transform: uppercase;
       margin-bottom: 8px;
     }
 
     h1 {
-      font-size: 2.2rem;
+      font-size: 2.15rem;
       color: var(--gold);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
     }
 
     header p {
       color: var(--muted);
-      font-size: 1rem;
+      font-size: 0.98rem;
     }
 
     .badge {
       display: inline-block;
       margin-top: 14px;
-      padding: 9px 18px;
+      padding: 8px 16px;
       border: 1px solid var(--gold);
+      background: rgba(224, 169, 43, 0.12);
       border-radius: 999px;
       color: var(--gold);
-      font-weight: 600;
+      font-weight: 700;
+      font-size: 0.92rem;
     }
 
     .btn {
       display: block;
+      width: 100%;
       max-width: 420px;
-      margin: 18px auto 0;
-      padding: 14px 18px;
+      margin: 16px auto 0;
+      padding: 14px 16px;
       background: var(--gold);
-      color: #121110;
+      color: #161719;
       text-decoration: none;
-      font-weight: 700;
+      font-weight: 800;
       border-radius: 10px;
       text-align: center;
     }
@@ -88,13 +108,14 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 18px;
-      margin-top: 18px;
+      margin-top: 16px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
     }
 
     .card h3 {
       color: var(--gold);
       margin-bottom: 12px;
-      font-size: 1.15rem;
+      font-size: 1.12rem;
     }
 
     .photo-card img {
@@ -102,25 +123,27 @@
       max-height: 420px;
       object-fit: cover;
       border-radius: 10px;
+      border: 1px solid rgba(224, 169, 43, 0.45);
       display: block;
     }
 
     .photo-fallback {
       display: none;
-      padding: 18px;
+      padding: 16px;
       border: 1px dashed var(--gold);
       border-radius: 10px;
       color: var(--muted);
       text-align: center;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
     }
 
     .row {
       display: flex;
       justify-content: space-between;
+      align-items: center;
       gap: 12px;
       padding: 11px 0;
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid #32363c;
     }
 
     .row:last-child {
@@ -133,33 +156,29 @@
       white-space: nowrap;
     }
 
+    .charity {
+      background: linear-gradient(135deg, #27231a 0%, #1d1f22 100%);
+      border-color: var(--gold);
+    }
+
     .info-line {
       margin-bottom: 8px;
-      color: var(--ink);
     }
 
     .info-line:last-child {
       margin-bottom: 0;
     }
 
-    .charity {
-      background: #1f1a10;
-      border-color: #6f5924;
-    }
-
-    .charity p {
-      color: var(--ink);
-    }
-
     a {
       color: var(--gold);
+      word-break: break-word;
     }
 
     footer {
       text-align: center;
       color: var(--muted);
       font-size: 0.9rem;
-      margin-top: 26px;
+      margin-top: 24px;
     }
   </style>
 </head>
@@ -168,14 +187,18 @@
     <header>
       <div class="sub">SALON COIFFURE</div>
       <h1>USAMA OB</h1>
-      
+      <p>Coupe, coiffage et soins masculins — réservation rapide et directe sur WhatsApp.</p>
+      <div class="badge">Offre Taifa : Coupe homme 20 DH seulement</div>
+      <a class="btn" href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">
+        Réserver sur WhatsApp (+212 690975119)
+      </a>
     </header>
 
     <div class="card photo-card">
       <h3>Aperçu du salon</h3>
-      <img id="salon-photo" src="salon.jpg" alt="USAMA OB Salon Coiffure" />
+      <img id="salon-photo" src="salon.webp" alt="USAMA OB Salon Coiffure" />
       <div id="photo-fallback" class="photo-fallback">
-        Ajoutez votre photo à la racine du dépôt sous le nom <strong>salon.jpg</strong> (ou <strong>salon.png</strong>) pour l’afficher ici.
+        Ajoutez votre photo à la racine du dépôt sous le nom <strong>salon.webp</strong> (ou <strong>salon.jpg</strong>) pour l’afficher ici.
       </div>
     </div>
 
@@ -186,11 +209,12 @@
       <div class="row"><span>Traçage barbe uniquement</span><span class="price">10 DH</span></div>
       <div class="row"><span>Shampoing + Brushing</span><span class="price">15 DH</span></div>
       <div class="row"><span>Soin visage (Gommage + Masque)</span><span class="price">25 DH</span></div>
-      <div class="row"><span>Formule complète (Coupe + Barbe + Shampoing)</span><span class="price">40 DH</span></
+      <div class="row"><span>Formule complète (Coupe + Barbe + Shampoing)</span><span class="price">40 DH</span></div>
+      <div class="row"><span>Pack Marié (Formule complète + Soin visage)</span><span class="price">150 DH</span></div>
     </section>
 
     <section class="card charity">
-      <h3>Coupe à domicile gratuite </h3>
+      <h3>Coupe à domicile gratuite (À domicile)</h3>
       <p>
         Initiative solidaire gratuite pour les personnes malades ou dans le besoin qui ne peuvent pas se déplacer — contactez-nous sur WhatsApp pour organiser le passage.
       </p>
@@ -218,13 +242,13 @@
     (function () {
       const img = document.getElementById("salon-photo");
       const fallback = document.getElementById("photo-fallback");
-      const candidates = ["salon.jpg", "salon.jpeg", "salon.png", "salon.webp", "image.jpg"];
-      let index = 0;
+      const candidates = ["salon.webp", "salon.jpg", "salon.jpeg", "salon.png", "image.jpg"];
+      let idx = 0;
 
       img.addEventListener("error", function () {
-        index += 1;
-        if (index < candidates.length) {
-          img.src = candidates[index];
+        idx += 1;
+        if (idx < candidates.length) {
+          img.src = candidates[idx];
         } else {
           img.style.display = "none";
           fallback.style.display = "block";

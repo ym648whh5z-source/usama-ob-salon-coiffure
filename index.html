@@ -78,8 +78,8 @@
     }
 
     .logo-ring {
-      width: 112px;
-      height: 112px;
+      width: 118px;
+      height: 118px;
       border-radius: 50%;
       border: 2px solid var(--gold);
       background: rgba(224, 169, 43, 0.08);
@@ -88,7 +88,7 @@
       align-items: center;
       justify-content: center;
       margin-bottom: 14px;
-      box-shadow: 0 0 22px rgba(224, 169, 43, 0.25);
+      box-shadow: 0 0 26px rgba(224, 169, 43, 0.28);
     }
 
     .logo-ring img {
@@ -96,6 +96,31 @@
       height: 100%;
       object-fit: cover;
       display: block;
+    }
+
+    .crest-line {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: "Cinzel", Georgia, "Times New Roman", serif;
+      font-size: 0.78rem;
+      letter-spacing: 3px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      opacity: 0.92;
+    }
+
+    .crest-line::before,
+    .crest-line::after {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold));
+    }
+
+    .crest-line::after {
+      background: linear-gradient(270deg, transparent, var(--gold));
     }
 
     h1 {
@@ -126,15 +151,19 @@
     }
 
     .badge {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       margin-top: 14px;
-      padding: 8px 16px;
+      padding: 8px 18px;
       border: 1px solid var(--gold);
-      background: rgba(224, 169, 43, 0.12);
+      background: rgba(224, 169, 43, 0.14);
       border-radius: 999px;
-      color: var(--gold);
+      color: var(--gold-bright);
       font-weight: 700;
       font-size: 0.92rem;
+      white-space: nowrap;
+      max-width: 100%;
     }
 
     .btn {
@@ -193,6 +222,14 @@
       border-radius: 10px;
       border: 1px solid rgba(224, 169, 43, 0.45);
       display: block;
+    }
+
+    .photo-caption {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+      letter-spacing: 0.4px;
     }
 
     .photo-fallback {
@@ -306,10 +343,11 @@
         />
       </div>
 
+      <div class="crest-line">Précision &amp; Élégance</div>
       <h1>USAMA OB</h1>
       <div class="sub">SALON COIFFURE</div>
       <p>Coupe, coiffage et soins masculins — réservation rapide et directe sur WhatsApp.</p>
-      <div class="badge"> </div>
+      <div class="badge">Offre Taifa : Coupe homme 15 DH</div>
       <a class="btn" href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">
         <span>Réserver sur WhatsApp</span>
         <span class="btn-phone">+212 690975119</span>
@@ -325,6 +363,7 @@
         <span>Salon</span>
       </div>
       <img id="salon-photo" src="Salon.jpg.WEBP" alt="USAMA OB Salon Coiffure" />
+      <p class="photo-caption">Ambiance moderne, finitions soignées &amp; hygiène irréprochable</p>
       <div id="photo-fallback" class="photo-fallback">
         Ajoutez votre photo à la racine du dépôt sous le nom <strong>Salon.jpg.WEBP</strong> (ou <strong>salon.jpg</strong>) pour l’afficher ici.
       </div>
@@ -356,7 +395,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="#e0a92b" stroke-width="2">
           <path d="M12 21s-7-4.35-9.33-8.57A5.5 5.5 0 0 1 12 6.35a5.5 5.5 0 0 1 9.33 6.08C19 16.65 12 21 12 21z" />
         </svg>
-        <span>Coupe à domicile gratuite </span>
+        <span>Coupe à domicile gratuite (À domicile)</span>
       </div>
       <p>
         Initiative solidaire gratuite pour les personnes malades ou dans le besoin qui ne peuvent pas se déplacer — contactez-nous sur WhatsApp pour organiser le passage.
@@ -373,7 +412,7 @@
       </div>
       <p class="info-line">Lundi – Dimanche : 09:00 – 23:00</p>
       <p class="info-line">
-        WhatsApp  :
+        WhatsApp :
         <a href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">+212 690975119</a>
       </p>
       <p class="info-line">

@@ -1,60 +1,403 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="fr" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Usama OB Salon Coiffure</title>
+  <title>USAMA OB — SALON COIFFURE</title>
+  <meta name="description" content="Coupe, coiffage et soins masculins — réservation rapide et directe sur WhatsApp." />
+
+  <!-- Open Graph (WhatsApp / Facebook / Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="USAMA OB — SALON COIFFURE" />
+  <meta property="og:description" content="Coupe, coiffage et soins masculins — réservation rapide et directe sur WhatsApp." />
+  <meta property="og:url" content="https://ym648whh5z-source.github.io/usama-ob-salon-coiffure/" />
+  <meta property="og:image" content="https://ym648whh5z-source.github.io/usama-ob-salon-coiffure/Salon.jpg.WEBP" />
+  <meta property="og:image:secure_url" content="https://ym648whh5z-source.github.io/usama-ob-salon-coiffure/Salon.jpg.WEBP" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="USAMA OB — SALON COIFFURE" />
+  <meta name="twitter:description" content="Coupe, coiffage et soins masculins — réservation rapide et directe sur WhatsApp." />
+  <meta name="twitter:image" content="https://ym648whh5z-source.github.io/usama-ob-salon-coiffure/Salon.jpg.WEBP" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&display=swap" rel="stylesheet" />
+
   <style>
+    :root {
+      --bg: #26292d;
+      --wall: #3f4246;
+      --card: #1d1f22;
+      --ink: #f4f5f7;
+      --muted: #c2c6cc;
+      --gold: #e0a92b;
+      --gold-bright: #f4c445;
+      --gold-soft: rgba(224, 169, 43, 0.16);
+      --led: #eef2f6;
+      --border: #52565c;
+    }
+
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
-      font-family: system-ui, -apple-system, sans-serif;
     }
+
+    html,
     body {
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background: #111;
-      color: #f5f5f5;
-      padding: 24px;
-    }
-    .card {
       width: 100%;
-      max-width: 440px;
-      background: #1c1c1c;
-      border: 1px solid #2e2e2e;
-      border-radius: 16px;
-      padding: 28px;
-      text-align: center;
-    }
-    h1 {
-      font-size: 1.5rem;
-      margin-bottom: 10px;
-    }
-    p {
-      color: #bdbdbd;
+      overflow-x: hidden;
+      background: linear-gradient(180deg, var(--wall) 0%, var(--bg) 55%, #17191c 100%);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
       line-height: 1.6;
-      margin-bottom: 20px;
     }
-    .btn {
+
+    .wrap {
+      display: block;
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px 14px 40px;
+    }
+
+    header,
+    .card,
+    footer {
+      display: block;
+      width: 100%;
+    }
+
+    header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: radial-gradient(circle at top, var(--gold-soft), rgba(29, 31, 34, 0.92) 70%);
+      border: 1px solid var(--border);
+      box-shadow: 0 0 0 1px rgba(238, 242, 246, 0.08), 0 14px 32px rgba(0, 0, 0, 0.35);
+      padding: 34px 16px 28px;
+      text-align: center;
+      border-radius: 16px;
+    }
+
+    .brand-logo {
+      width: 56px;
+      height: 56px;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 4px 12px rgba(224, 169, 43, 0.3));
+    }
+
+    h1 {
+      font-family: "Cinzel", Georgia, "Times New Roman", serif;
+      font-size: clamp(2.55rem, 8.5vw, 3.7rem);
+      font-weight: 800;
+      color: var(--gold-bright);
+      letter-spacing: 3px;
+      line-height: 1.08;
+      margin-bottom: 8px;
+      text-shadow: 0 4px 18px rgba(224, 169, 43, 0.3);
+    }
+
+    .sub {
+      font-family: "Cinzel", Georgia, "Times New Roman", serif;
+      letter-spacing: 4px;
+      color: var(--led);
+      font-size: 1.15rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 540px;
+    }
+
+    .badge {
       display: inline-block;
+      margin-top: 14px;
+      padding: 8px 16px;
+      border: 1px solid var(--gold);
+      background: rgba(224, 169, 43, 0.12);
+      border-radius: 999px;
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      width: 100%;
+      max-width: 420px;
+      margin: 16px auto 0;
+      padding: 13px 16px;
+      background: var(--gold);
+      color: #161719;
       text-decoration: none;
-      background: #e1306c;
-      color: #fff;
-      font-weight: 600;
-      padding: 12px 20px;
+      font-weight: 800;
       border-radius: 10px;
+      text-align: center;
+      line-height: 1.25;
+    }
+
+    .btn .btn-phone {
+      font-size: 1.05rem;
+      letter-spacing: 0.5px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-top: 16px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .card-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold);
+      margin-bottom: 12px;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .card-title svg {
+      width: 24px;
+      height: 24px;
+      flex: 0 0 24px;
+    }
+
+    .photo-card img {
+      width: 100%;
+      max-height: 420px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid rgba(224, 169, 43, 0.45);
+      display: block;
+    }
+
+    .photo-fallback {
+      display: none;
+      padding: 16px;
+      border: 1px dashed var(--gold);
+      border-radius: 10px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid #32363c;
+    }
+
+    .row:last-child {
+      border-bottom: none;
+    }
+
+    .service-name {
+      flex: 1 1 auto;
+      min-width: 0;
+      color: var(--ink);
+    }
+
+    .price {
+      flex: 0 0 auto;
+      color: var(--gold);
+      font-weight: 700;
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    .charity {
+      background: linear-gradient(135deg, #27231a 0%, #1d1f22 100%);
+      border-color: var(--gold);
+    }
+
+    .charity p {
+      color: var(--ink);
+    }
+
+    .info-line {
+      margin-bottom: 8px;
+    }
+
+    .info-line:last-child {
+      margin-bottom: 0;
+    }
+
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .social-btn {
+      flex: 1 1 160px;
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--gold);
+      background: rgba(224, 169, 43, 0.1);
+      color: var(--gold);
+      text-decoration: none;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    .social-btn:hover {
+      background: var(--gold);
+      color: #161719;
+    }
+
+    a {
+      color: var(--gold);
+      word-break: break-word;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 24px;
     }
   </style>
 </head>
 <body>
-  <main class="card">
-    <h1>Usama OB Salon Coiffure</h1>
-    <p>مرحباً بكم في الصالون. للحجز ومشاهدة آخر الأعمال تابعونا على إنستغرام.</p>
-    <a class="btn" href="https://www.instagram.com/USERNAME/" target="_blank" rel="noopener noreferrer">
-      إنستغرام الصالون
-    </a>
-  </main>
+  <div class="wrap">
+    <header>
+      <svg class="brand-logo" viewBox="0 0 64 64" fill="none" aria-label="Logo USAMA OB">
+        <circle cx="32" cy="32" r="29" stroke="#e0a92b" stroke-width="2" />
+        <path d="M22 18L32 33L42 18" stroke="#f4c445" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="22" cy="43" r="5" stroke="#f4c445" stroke-width="2.4" />
+        <circle cx="42" cy="43" r="5" stroke="#f4c445" stroke-width="2.4" />
+        <path d="M26 39L32 33L38 39" stroke="#f4c445" stroke-width="2.4" stroke-linecap="round" />
+      </svg>
+      <h1>USAMA OB</h1>
+      <div class="sub">SALON COIFFURE</div>
+      <p>Coupe, coiffage et soins masculins — réservation rapide et directe sur WhatsApp.</p>
+      <div class="badge">Offre Taifa : Coupe homme 20 DH seulement</div>
+      <a class="btn" href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">
+        <span>Réserver sur WhatsApp</span>
+        <span class="btn-phone">+212 690975119</span>
+      </a>
+    </header>
+
+    <div class="card photo-card">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#e0a92b" stroke-width="2">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <circle cx="12" cy="12" r="3" />
+        </svg>
+        <span>Salon</span>
+      </div>
+      <img id="salon-photo" src="Salon.jpg.WEBP" alt="USAMA OB Salon Coiffure" />
+      <div id="photo-fallback" class="photo-fallback">
+        Ajoutez votre photo à la racine du dépôt sous le nom <strong>Salon.jpg.WEBP</strong> (ou <strong>salon.jpg</strong>) pour l’afficher ici.
+      </div>
+    </div>
+
+    <section class="card">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#e0a92b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="6" cy="6" r="3" />
+          <circle cx="6" cy="18" r="3" />
+          <line x1="20" y1="4" x2="8.12" y2="15.88" />
+          <line x1="14.47" y1="14.48" x2="20" y2="20" />
+          <line x1="8.12" y1="8.12" x2="12" y2="12" />
+        </svg>
+        <span>Services &amp; Tarifs</span>
+      </div>
+      <div class="row"><span class="service-name">Coupe homme</span><span class="price">15 DH</span></div>
+      <div class="row"><span class="service-name">Coupe + Barbe</span><span class="price">25 DH</span></div>
+      <div class="row"><span class="service-name">Traçage barbe uniquement</span><span class="price">10 DH</span></div>
+      <div class="row"><span class="service-name">Shampoing + Brushing</span><span class="price">15 DH</span></div>
+      <div class="row"><span class="service-name">Soin visage (Gommage + Masque)</span><span class="price">25 DH</span></div>
+      <div class="row"><span class="service-name">Formule complète (Coupe + Barbe + Shampoing)</span><span class="price">40 DH</span></div>
+    </section>
+
+    <section class="card charity">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#e0a92b" stroke-width="2">
+          <path d="M12 21s-7-4.35-9.33-8.57A5.5 5.5 0 0 1 12 6.35a5.5 5.5 0 0 1 9.33 6.08C19 16.65 12 21 12 21z" />
+        </svg>
+        <span>Coupe à domicile gratuite (À domicile)</span>
+      </div>
+      <p>
+        Initiative solidaire gratuite pour les personnes malades ou dans le besoin qui ne peuvent pas se déplacer — contactez-nous sur WhatsApp pour organiser le passage.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="card-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#e0a92b" stroke-width="2">
+          <circle cx="12" cy="12" r="9" />
+          <path d="M12 7v5l3 2" />
+        </svg>
+        <span>Horaires &amp; Contact</span>
+      </div>
+      <p class="info-line">Lundi – Dimanche : 09:00 – 23:00</p>
+      <p class="info-line">
+        WhatsApp direct :
+        <a href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">+212 690975119</a>
+      </p>
+      <p class="info-line">
+        Adresse :
+        <a href="https://maps.app.goo.gl/qPTSKxGuXBUd316m8?g_st=ic" target="_blank" rel="noopener noreferrer">
+          Ouvrir dans Google Maps
+        </a>
+      </p>
+      <div class="socials">
+        <a class="social-btn" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a class="social-btn" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a class="social-btn" href="https://x.com/" target="_blank" rel="noopener noreferrer">Twitter / X</a>
+      </div>
+    </section>
+
+    <footer>USAMA OB — SALON COIFFURE 2026 ©</footer>
+  </div>
+
+  <script>
+    (function () {
+      const img = document.getElementById("salon-photo");
+      const fallback = document.getElementById("photo-fallback");
+      const candidates = [
+        "Salon.jpg.WEBP",
+        "salon.webp",
+        "salon.jpg",
+        "salon.jpeg",
+        "salon.png",
+        "image.jpg"
+      ];
+      let idx = 0;
+
+      img.addEventListener("error", function () {
+        idx += 1;
+        if (idx < candidates.length) {
+          img.src = candidates[idx];
+        } else {
+          img.style.display = "none";
+          fallback.style.display = "block";
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

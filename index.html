@@ -22,6 +22,10 @@
   <meta name="twitter:description" content="Coupe, coiffage et soins masculins — réservation rapide et directe sur WhatsApp." />
   <meta name="twitter:image" content="https://ym648whh5z-source.github.io/usama-ob-salon-coiffure/Salon.jpg.WEBP" />
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&display=swap" rel="stylesheet" />
+
   <style>
     :root {
       --bg: #26292d;
@@ -30,6 +34,7 @@
       --ink: #f4f5f7;
       --muted: #c2c6cc;
       --gold: #e0a92b;
+      --gold-bright: #f4c445;
       --gold-soft: rgba(224, 169, 43, 0.16);
       --led: #eef2f6;
       --border: #52565c;
@@ -67,32 +72,42 @@
     }
 
     header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
       background: radial-gradient(circle at top, var(--gold-soft), rgba(29, 31, 34, 0.92) 70%);
       border: 1px solid var(--border);
       box-shadow: 0 0 0 1px rgba(238, 242, 246, 0.08), 0 14px 32px rgba(0, 0, 0, 0.35);
-      padding: 32px 16px 26px;
+      padding: 34px 16px 28px;
       text-align: center;
       border-radius: 16px;
     }
 
-    .sub {
+    h1 {
+      font-family: "Cinzel", Georgia, "Times New Roman", serif;
+      font-size: clamp(2.55rem, 8.5vw, 3.7rem);
+      font-weight: 800;
+      color: var(--gold-bright);
       letter-spacing: 3px;
-      color: var(--led);
-      font-size: 0.82rem;
-      text-transform: uppercase;
+      line-height: 1.08;
       margin-bottom: 8px;
+      text-shadow: 0 4px 18px rgba(224, 169, 43, 0.3);
     }
 
-    h1 {
-      font-size: 2.15rem;
-      color: var(--gold);
-      margin-bottom: 8px;
-      letter-spacing: 1px;
+    .sub {
+      font-family: "Cinzel", Georgia, "Times New Roman", serif;
+      letter-spacing: 4px;
+      color: var(--led);
+      font-size: 1.15rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 12px;
     }
 
     header p {
       color: var(--muted);
       font-size: 0.98rem;
+      max-width: 540px;
     }
 
     .badge {
@@ -108,17 +123,27 @@
     }
 
     .btn {
-      display: block;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
       width: 100%;
       max-width: 420px;
       margin: 16px auto 0;
-      padding: 14px 16px;
+      padding: 13px 16px;
       background: var(--gold);
       color: #161719;
       text-decoration: none;
       font-weight: 800;
       border-radius: 10px;
       text-align: center;
+      line-height: 1.25;
+    }
+
+    .btn .btn-phone {
+      font-size: 1.05rem;
+      letter-spacing: 0.5px;
     }
 
     .card {
@@ -229,12 +254,13 @@
 <body>
   <div class="wrap">
     <header>
-      <div class="sub">SALON COIFFURE</div>
       <h1>USAMA OB</h1>
+      <div class="sub">SALON COIFFURE</div>
       <p>Coupe, coiffage et soins masculins — réservation rapide et directe sur WhatsApp.</p>
       <div class="badge">Offre Taifa : Coupe homme 20 DH seulement</div>
       <a class="btn" href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">
-        Réserver sur WhatsApp (+212 690975119)
+        <span>Réserver sur WhatsApp</span>
+        <span class="btn-phone">+212 690975119</span>
       </a>
     </header>
 
@@ -254,7 +280,6 @@
       <div class="row"><span>Shampoing + Brushing</span><span class="price">15 DH</span></div>
       <div class="row"><span>Soin visage (Gommage + Masque)</span><span class="price">25 DH</span></div>
       <div class="row"><span>Formule complète (Coupe + Barbe + Shampoing)</span><span class="price">40 DH</span></div>
-      <div class="row"><span>Pack Marié (Formule complète + Soin visage)</span><span class="price">150 DH</span></div>
     </section>
 
     <section class="card charity">
@@ -266,11 +291,11 @@
 
     <section class="card">
       <h3>Horaires &amp; Contact</h3>
+      <p class="info-line">Lundi – Dimanche : 09:00 – 23:00</p>
       <p class="info-line">
         WhatsApp direct :
         <a href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">+212 690975119</a>
       </p>
-      <p class="info-line">Lundi – Dimanche : 09:00 – 23:00</p>
       <p class="info-line">
         Adresse :
         <a href="https://maps.app.goo.gl/qPTSKxGuXBUd316m8?g_st=ic" target="_blank" rel="noopener noreferrer">

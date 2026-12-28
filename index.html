@@ -14,15 +14,15 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
 
   <style>
     :root {
       --bg: #26292d;
       --wall: #3f4246;
       --card: #1d1f22;
-      --ink: #f4f5f7;
-      --muted: #c2c6cc;
+      --ink: #f7f8fa;
+      --muted: #d2d6dc;
       --gold: #e0a92b;
       --gold-bright: #f4c445;
       --border: #52565c;
@@ -36,15 +36,16 @@
       overflow-x: hidden;
       background: linear-gradient(180deg, var(--wall) 0%, var(--bg) 55%, #17191c 100%);
       color: var(--ink);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-      line-height: 1.6;
+      font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      line-height: 1.55;
+      letter-spacing: 0.3px;
     }
 
     .wrap {
       width: 100%;
       max-width: 720px;
       margin: 0 auto;
-      padding: 20px 14px 40px;
+      padding: 20px 14px 42px;
     }
 
     header {
@@ -79,7 +80,7 @@
     .crest-line {
       font-family: "Cinzel", Georgia, serif;
       font-size: 0.78rem;
-      letter-spacing: 3px;
+      letter-spacing: 3.5px;
       color: var(--gold);
       text-transform: uppercase;
       margin-bottom: 8px;
@@ -96,7 +97,6 @@
       text-shadow: 0 4px 18px rgba(224, 169, 43, 0.28);
     }
 
-    /* فاصل ذهبي بمقص في المنتصف مثل اللوحة الفخمة */
     .emblem-divider {
       display: flex;
       align-items: center;
@@ -127,18 +127,19 @@
 
     .sub {
       font-family: "Cinzel", Georgia, serif;
-      letter-spacing: 4.5px;
-      color: #f7f8fa;
-      font-size: 1.08rem;
+      letter-spacing: 5px;
+      color: #ffffff;
+      font-size: 1.06rem;
       font-weight: 700;
       text-transform: uppercase;
       margin-bottom: 12px;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
     }
 
     header p {
-      color: var(--muted);
-      font-size: 0.98rem;
+      color: #eef1f5;
+      font-size: 1.15rem;
+      font-style: italic;
       max-width: 540px;
     }
 
@@ -150,8 +151,10 @@
       background: rgba(224, 169, 43, 0.14);
       border-radius: 999px;
       color: var(--gold-bright);
+      font-family: system-ui, -apple-system, sans-serif;
       font-weight: 700;
       font-size: 0.92rem;
+      letter-spacing: 0;
     }
 
     .btn {
@@ -166,8 +169,10 @@
       background: var(--gold);
       color: #161719;
       text-decoration: none;
+      font-family: system-ui, -apple-system, sans-serif;
       font-weight: 800;
       border-radius: 10px;
+      letter-spacing: 0;
     }
 
     .card {
@@ -179,10 +184,12 @@
     }
 
     .card-title {
+      font-family: "Cinzel", Georgia, serif;
       color: var(--gold);
       margin-bottom: 12px;
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       font-weight: 700;
+      letter-spacing: 1px;
     }
 
     .photo-card img {
@@ -196,53 +203,92 @@
 
     .photo-caption {
       margin-top: 10px;
-      color: var(--muted);
-      font-size: 0.92rem;
+      color: #eef1f5;
+      font-size: 1.08rem;
+      font-style: italic;
       text-align: center;
     }
 
     .row {
       display: flex;
       justify-content: space-between;
+      align-items: center;
       gap: 16px;
       padding: 12px 0;
       border-bottom: 1px solid #32363c;
+      font-size: 1.16rem;
     }
 
     .row:last-child { border-bottom: none; }
-    .price { color: var(--gold); font-weight: 700; white-space: nowrap; }
+    .service-name { color: #ffffff; font-weight: 500; }
+    .price {
+      font-family: system-ui, -apple-system, sans-serif;
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.98rem;
+      white-space: nowrap;
+      letter-spacing: 0;
+    }
 
     .charity {
       background: linear-gradient(135deg, #27231a 0%, #1d1f22 100%);
       border-color: var(--gold);
     }
 
+    .charity p {
+      color: #ffffff;
+      font-size: 1.14rem;
+    }
+
+    .info-line {
+      color: #ffffff;
+      font-size: 1.14rem;
+      margin-bottom: 6px;
+    }
+
+    .info-line:last-of-type { margin-bottom: 0; }
+
     .socials {
-      display: flex;
-      flex-wrap: wrap;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 10px;
       margin-top: 14px;
     }
 
     .social-btn {
-      flex: 1 1 160px;
-      padding: 10px 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 14px;
       border-radius: 10px;
       border: 1px solid var(--gold);
       background: rgba(224, 169, 43, 0.1);
-      color: var(--gold);
+      color: var(--gold-bright);
       text-decoration: none;
       text-align: center;
+      font-family: system-ui, -apple-system, sans-serif;
       font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0;
     }
 
-    a { color: var(--gold); }
+    .social-btn svg {
+      width: 18px;
+      height: 18px;
+      flex: 0 0 18px;
+      fill: currentColor;
+    }
+
+    a { color: var(--gold-bright); }
 
     footer {
       text-align: center;
       color: var(--muted);
-      font-size: 0.9rem;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.88rem;
       margin-top: 24px;
+      letter-spacing: 0;
     }
   </style>
 </head>
@@ -253,7 +299,7 @@
         <img src="hand-scissors.jpg.jpg" alt="Logo USAMA OB" />
       </div>
 
-      <div class="crest-line">Précision &amp; Élégance</div>
+      <div class="crest-line">Luxury &amp; Elegance</div>
       <h1>USAMA OB</h1>
 
       <div class="emblem-divider" aria-hidden="true">
@@ -268,7 +314,7 @@
 
       <div class="sub">SALON COIFFURE</div>
       <p>Coupe, coiffage et soins masculins — réservation rapide et directe sur WhatsApp.</p>
-      <div class="badge">Offre Tarifa : Coupe homme 15 DH</div>
+      <div class="badge">Offre Taifa : Coupe homme 20 DH</div>
       <a class="btn" href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">
         <span>Réserver sur WhatsApp</span>
         <span>+212 690975119</span>
@@ -283,16 +329,16 @@
 
     <section class="card">
       <div class="card-title">Services &amp; Tarifs</div>
-      <div class="row"><span>Coupe homme</span><span class="price">15 DH</span></div>
-      <div class="row"><span>Coupe + Barbe</span><span class="price">25 DH</span></div>
-      <div class="row"><span>Traçage barbe uniquement</span><span class="price">10 DH</span></div>
-      <div class="row"><span>Shampoing + Brushing</span><span class="price">15 DH</span></div>
-      <div class="row"><span>Soin visage (Gommage + Masque)</span><span class="price">25 DH</span></div>
-      <div class="row"><span>Formule complète (Coupe + Barbe + Shampoing)</span><span class="price">40 DH</span></div>
+      <div class="row"><span class="service-name">Coupe homme</span><span class="price">15 DH</span></div>
+      <div class="row"><span class="service-name">Coupe + Barbe</span><span class="price">25 DH</span></div>
+      <div class="row"><span class="service-name">Traçage barbe uniquement</span><span class="price">10 DH</span></div>
+      <div class="row"><span class="service-name">Shampoing + Brushing</span><span class="price">15 DH</span></div>
+      <div class="row"><span class="service-name">Soin visage (Gommage + Masque)</span><span class="price">25 DH</span></div>
+      <div class="row"><span class="service-name">Formule complète (Coupe + Barbe + Shampoing)</span><span class="price">40 DH</span></div>
     </section>
 
     <section class="card charity">
-      <div class="card-title">Coupe à domicile gratuite </div>
+      <div class="card-title">Coupe à domicile gratuite (À domicile)</div>
       <p>
         Initiative solidaire gratuite pour les personnes malades ou dans le besoin qui ne peuvent pas se déplacer — contactez-nous sur WhatsApp pour organiser le passage.
       </p>
@@ -300,14 +346,39 @@
 
     <section class="card">
       <div class="card-title">Horaires &amp; Contact</div>
-      <p>Lundi – Dimanche : 09:00 – 23:00</p>
-      <p>WhatsApp direct : <a href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">+212 690975119</a></p>
-      <p>Instagram : <a href="https://www.instagram.com/usamaob.barbershop/" target="_blank" rel="noopener noreferrer">@usamaob.barbershop</a></p>
-      <p>Adresse : <a href="https://maps.app.goo.gl/qPTSKxGuXBUd316m8?g_st=ic" target="_blank" rel="noopener noreferrer">Ouvrir dans Google Maps</a></p>
+      <p class="info-line">Lundi – Dimanche : 09:00 – 23:00</p>
+      <p class="info-line">WhatsApp direct : <a href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">+212 690975119</a></p>
+      <p class="info-line">Instagram : <a href="https://www.instagram.com/usamaob.barbershop/" target="_blank" rel="noopener noreferrer">@usamaob.barbershop</a></p>
+      <p class="info-line">Adresse : <a href="https://maps.app.goo.gl/qPTSKxGuXBUd316m8?g_st=ic" target="_blank" rel="noopener noreferrer">Ouvrir dans Google Maps</a></p>
+
       <div class="socials">
-        <a class="social-btn" href="https://www.instagram.com/usamaob.barbershop/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a class="social-btn" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a class="social-btn" href="https://x.com/" target="_blank" rel="noopener noreferrer">Twitter / X</a>
+        <a class="social-btn" href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.05c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.83-4.2-4.98-4.4-.15-.2-1.19-1.58-1.19-3.01 0-1.43.75-2.13 1.02-2.42.27-.29.58-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.08 1.32 2.38 1.47.3.15.47.12.65-.07.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.34.07.12.07.7-.17 1.38z" />
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+
+        <a class="social-btn" href="https://www.instagram.com/usamaob.barbershop/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+          </svg>
+          <span>Instagram</span>
+        </a>
+
+        <a class="social-btn" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.56c0-.93.26-1.56 1.59-1.56h1.7V4.14c-.29-.04-1.3-.13-2.48-.13-2.46 0-4.14 1.5-4.14 4.26v2.33H7.4v3.2h2.77V22h3.33z" />
+          </svg>
+          <span>Facebook</span>
+        </a>
+
+        <a class="social-btn" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+          </svg>
+          <span>Twitter / X</span>
+        </a>
       </div>
     </section>
 

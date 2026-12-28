@@ -56,6 +56,7 @@
       padding: 30px 16px 28px;
       text-align: center;
       border-radius: 16px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
     }
 
     .logo-ring {
@@ -77,7 +78,7 @@
 
     .crest-line {
       font-family: "Cinzel", Georgia, serif;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       letter-spacing: 3px;
       color: var(--gold);
       text-transform: uppercase;
@@ -90,17 +91,49 @@
       font-weight: 800;
       color: var(--gold-bright);
       letter-spacing: 3px;
-      line-height: 1.1;
-      margin-bottom: 6px;
+      line-height: 1.08;
+      margin-bottom: 8px;
+      text-shadow: 0 4px 18px rgba(224, 169, 43, 0.28);
+    }
+
+    /* فاصل ذهبي بمقص في المنتصف مثل اللوحة الفخمة */
+    .emblem-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: min(260px, 78%);
+      margin: 2px auto 8px;
+    }
+
+    .emblem-divider::before,
+    .emblem-divider::after {
+      content: "";
+      flex: 1;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, var(--gold), rgba(244, 196, 69, 0.85));
+    }
+
+    .emblem-divider::after {
+      background: linear-gradient(270deg, transparent, var(--gold), rgba(244, 196, 69, 0.85));
+    }
+
+    .emblem-divider svg {
+      width: 18px;
+      height: 18px;
+      flex: 0 0 18px;
+      stroke: var(--gold-bright);
     }
 
     .sub {
       font-family: "Cinzel", Georgia, serif;
-      letter-spacing: 4px;
-      color: #eef2f6;
-      font-size: 1.1rem;
+      letter-spacing: 4.5px;
+      color: #f7f8fa;
+      font-size: 1.08rem;
       font-weight: 700;
+      text-transform: uppercase;
       margin-bottom: 12px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
     }
 
     header p {
@@ -222,6 +255,17 @@
 
       <div class="crest-line">Précision &amp; Élégance</div>
       <h1>USAMA OB</h1>
+
+      <div class="emblem-divider" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="6" cy="6" r="2.5" />
+          <circle cx="6" cy="18" r="2.5" />
+          <line x1="20" y1="4" x2="8.12" y2="15.88" />
+          <line x1="14.47" y1="14.48" x2="20" y2="20" />
+          <line x1="8.12" y1="8.12" x2="12" y2="12" />
+        </svg>
+      </div>
+
       <div class="sub">SALON COIFFURE</div>
       <p>Coupe, coiffage et soins masculins — réservation rapide et directe sur WhatsApp.</p>
       <div class="badge">Offre Taifa : Coupe homme 20 DH</div>

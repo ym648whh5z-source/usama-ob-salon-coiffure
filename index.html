@@ -196,9 +196,9 @@
 
     <div class="card photo-card">
       <h3>Aperçu du salon</h3>
-      <img id="salon-photo" src=⁠"src="Salon.jpg.WEBP" alt="USAMA OB Salon Coiffure" />
+      <img id="salon-photo" src="Salon.jpg.WEBP" alt="USAMA OB Salon Coiffure" />
       <div id="photo-fallback" class="photo-fallback">
-        Ajoutez votre photo à la racine du dépôt sous le nom <strong>salon.webp</strong> (ou <strong>salon.jpg</strong>) pour l’afficher ici.
+        Ajoutez votre photo à la racine du dépôt sous le nom <strong>Salon.jpg.WEBP</strong> (ou <strong>salon.jpg</strong>) pour l’afficher ici.
       </div>
     </div>
 
@@ -235,14 +235,21 @@
       </p>
     </section>
 
-    <footer>USAMA OB — SALON COIFFURE 2027 ©</footer>
+    <footer>USAMA OB — SALON COIFFURE 2026 ©</footer>
   </div>
 
   <script>
     (function () {
       const img = document.getElementById("salon-photo");
       const fallback = document.getElementById("photo-fallback");
-      const candidates = ["salon.webp", "salon.jpg", "salon.jpeg", "salon.png", "image.jpg"];
+      const candidates = [
+        "Salon.jpg.WEBP",
+        "salon.webp",
+        "salon.jpg",
+        "salon.jpeg",
+        "salon.png",
+        "image.jpg"
+      ];
       let idx = 0;
 
       img.addEventListener("error", function () {

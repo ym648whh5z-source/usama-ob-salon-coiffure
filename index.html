@@ -78,8 +78,8 @@
     }
 
     .logo-ring {
-      width: 96px;
-      height: 96px;
+      width: 112px;
+      height: 112px;
       border-radius: 50%;
       border: 2px solid var(--gold);
       background: rgba(224, 169, 43, 0.08);
@@ -304,7 +304,7 @@
       <h1>USAMA OB</h1>
       <div class="sub">SALON COIFFURE</div>
       <p>Coupe, coiffage et soins masculins — réservation rapide et directe sur WhatsApp.</p>
-      <div class="badge">Offre Taifa : Coupe homme 20 DH seulement</div>
+      <div class="badge">Offre Tarifa : Coupe homme 20 DH seulement</div>
       <a class="btn" href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">
         <span>Réserver sur WhatsApp</span>
         <span class="btn-phone">+212 690975119</span>
@@ -368,7 +368,7 @@
       </div>
       <p class="info-line">Lundi – Dimanche : 09:00 – 23:00</p>
       <p class="info-line">
-        WhatsApp direct :
+        WhatsApp :
         <a href="https://wa.me/212690975119" target="_blank" rel="noopener noreferrer">+212 690975119</a>
       </p>
       <p class="info-line">
@@ -393,40 +393,12 @@
 
   <script>
     (function () {
-      const logo = document.getElementById("logo-photo");
-      const logoCandidates = ["hand-scissors.jpg", "IMG_9382.webp", "hand-scissors.webp", "hand-scissors.png"];
-      let logoIdx = 0;
-
-      if (logo) {
-        logo.addEventListener("error", function () {
-          logoIdx += 1;
-          if (logoIdx < logoCandidates.length) {
-            logo.src = logoCandidates[logoIdx];
-          }
-        });
-      }
-
       const img = document.getElementById("salon-photo");
       const fallback = document.getElementById("photo-fallback");
-      const candidates = [
-        "Salon.jpg.WEBP",
-        "salon.webp",
-        "salon.jpg",
-        "salon.jpeg",
-        "salon.png",
-        "image.jpg"
-      ];
-      let idx = 0;
-
       if (!img || !fallback) return;
       img.addEventListener("error", function () {
-        idx += 1;
-        if (idx < candidates.length) {
-          img.src = candidates[idx];
-        } else {
-          img.style.display = "none";
-          fallback.style.display = "block";
-        }
+        img.style.display = "none";
+        fallback.style.display = "block";
       });
     })();
   </script>
